@@ -15,7 +15,7 @@ Umer Zahid: I also installed the VS Code, Java SDK, Maven and also set the envir
 
 Benjamin Linthicum: Installed the necessary software. 
 
-Sam Zirbel : We Learned about SDLC 
+Sam Zirbel : We Learned about SDLC and that evening I installed all the necessary software listed.  Additionally I began setting up revature specific items such as my email : samuel.zirbel@revature.net
 
 
 <h1> Day 2 </h1>
