@@ -5,15 +5,17 @@ https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/
 
 # Day 1
 
-Jameson Wang: Install all the software on my machines
+Jameson Wang: Install all the software on my machines. Reviewed Agile Software Development.
 
 Blake: Also installed all software, and took notes on Tim's presenation of the SDLC
 
 Justin Chang: Learn about SDLC and install software
 
-Umer Zahid: I also installed the VS Code, Java SDK, Maven and also set the environment variables from system.
+Umer Zahid: I also installed the VS Code, Java SDK, Maven and also set the environment variables from the system.
 
 Benjamin Linthicum: Installed the necessary software. 
+
+Sam Zirbel : We Learned about SDLC 
 
 
 <h1> Day 2 </h1>
