@@ -1,5 +1,6 @@
 Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
+https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing
 
 
 # Day 1
