@@ -10,5 +10,7 @@ Blake: Also installed all software, and took notes on Tim's presenation of the S
 
 Justin Chang: Learn about SDLC and install software
 
+Umer Zahid: I also installed the VS Code, Java SDK, Maven and also set the environment variables from system. 
+
 
 <h1> Day 2 </h1>
