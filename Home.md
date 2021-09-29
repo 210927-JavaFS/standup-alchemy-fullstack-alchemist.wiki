@@ -20,4 +20,16 @@ Sam Zirbel : We Learned about SDLC and that evening I installed all the necessar
 
 <h1> Day 2 </h1>
 
+
+Jameson Wang: Review the content of the course yesterday. I am going to learn today’s course and work on Project Zero.
+
+Blake: Took notes on the lecture about basic Java components and Git. 
+
+Justin Chang: Reviewed the lecture about classes, methods, and github commands.
+
 Umer Zahid: On day 2, I created my first JAVA program. read about the Git. create Hackerrank account. Did my first challenge in HackerRank. I also read about different Agile Frameworks (Scrum, Kanban, and ScrumBan). Today we are getting project so i am planning to read about it and some programming.
+
+Benjamin Linthicum: Listened to the lecture, refreshing my memory on some of the quirks of Java and its syntax.
+
+Sam Zirbel : Yesterday I reviewed my notes from class, and then I searched around for other information on the SDLC and found the MIT open courseware website and started watching one on agile development.
+
