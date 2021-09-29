@@ -19,3 +19,5 @@ Sam Zirbel : We Learned about SDLC and that evening I installed all the necessar
 
 
 <h1> Day 2 </h1>
+
+Umer Zahid: On day 2, I created my first JAVA program. read about the Git. create Hackerrank account. Did my first challenge in HackerRank. I also read about different Agile Frameworks (Scrum, Kanban, and ScrumBan). Today we are getting project so i am planning to read about it and some programming.
