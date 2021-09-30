@@ -10,11 +10,11 @@ Blake Dobbins: Yesterday we completed the names.txt assignment through Git. We w
 
 Justin Chang: Reviewed the project 0 requirements and read up on password encryption. Today I will practice coding and work on making the kanban board for project 0.
 
+Umer Zahid: I setup Kanban on git. Made the first page of bank page. Today i am planning to build open account page.
+
 Benjamin Linthicum: Refreshed my memory on some of the intricacies of classes and object oriented programming.
 
 Sam Zirbel : Yesterday I was started looking into the java scanner class and started setting up the kanban board, brainstorming on the project, and outlining different deliverables.  Today I plan to start work on a project code snippet using the scanner class.
-
-Umer Zahid: I setup Kanban on git. Made the first page of bank page. Today i am planning to build open account page.
 
 
 <h1> Day 2 </h1>
