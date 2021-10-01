@@ -2,6 +2,22 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+## Day 4
+
+
+1. Jameson Wang: Review the last days course content. Worked on Project 0. Today I am going to study the lecture and continue work on Project 0.
+
+2. Blake Dobbins: In class we went over control flow, memory, Strings, throwables, abstract classes and interfaces. We also did a couple demos on control flow and throwables. Work on the project will start when I’m more capable.
+
+3. Justin Chang: Yesterday I reviewed some past lecture material and also worked on the kanban board for project 0.
+
+4. Umer Zahid: I read about scanner class and create customer class for project. I read the whole lecture again for brainstorming. Today i am planning to work on kanban board.
+
+5. Benjamin Linthicum: Reviewed the material on exceptions, errors, and try/catch independently. Am anticipating learning about Java’s database connectivity before designing project 0.
+
+6. Sam Zirbel : Yesterday I worked on reading documents in order to figure out TDD in java, this was instead of the previously planned code snippet regarding the scanner class which we talked about yesterday.  Today I plan to continue to flush out the mechanics of a java TDD.
+
+
 ## Day 3
 
 1. Jameson Wang: Studied on the Revature Pro. Worked on Project 0. Today I will continue to work on Project 0. Study on the Revature Pro.
