@@ -2,8 +2,36 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
-## Day 4
 
+## Day 6 Reflection : Tue, Oct 5, 2021
+
+1. Jameson Wang: Worked on Project 0 and reviewed the lecture content. Going to study the lecture today and experiment with the coding projects in the demo on Github.
+
+2. Blake Dobbins: Yesterday was a QC day, so we had interview practice and took a quiz. Afterwards we took notes on JUnit and logback. 
+
+3. Justin Chang: I spent the day reviewing and practicing the lecture material as well as planning my project 0 more.
+
+4. Umer Zahid: Prepare for QC. practice the log4j and JUnit. Watch videos and read material related to Log4j and Junit. My Internet service was acting up so i have to rely on my cellphone hotspot which kept me to work on project. Today planning to work on project and will study the lecture.
+
+5. Benjamin Linthicum: Reviewed the lecture recording afterwards to catch a few important details I missed for building my demo.
+
+6. Sam Zirbel : I have reviewed some of my mistakes from the QC meeting in an attempt to better answer questions in the One-On-One meeting.  Learning about Testing and TDD this past day caused revision of my initial testing notes - from herein I am going to focus more on working on project aspects touched on in class rather than going out of my way for things that have not.
+
+## Day 5 Reflection : Monday, Oct 4, 2021
+
+1. Jameson Wang: Searched how to store passwords. Worked on Project 0. 
+
+2. Blake Dobbins: After the group meeting, we listened to a presentation from Revature’s chief product officer. Then, I did some challenges on hackerrank and reviewed the material from the week through revature pro. Also learned about Java factories and singleton classes. 
+
+3. Justin Chang: I got my timesheet set up and filled out. Then I spent the rest of the day studying the lecture material.
+
+4. Umer Zahid: Worked on the project: create classes for Admin portal, customer portal and employee portal. Try to add some method although they are not completed yet. I was stuck with database. Then watch videos on PostgreSQL.
+
+5. Benjamin Linthicum: Did some independent research on Factory and Singleton design patterns. Additionally, I finally figured out how to fill out my timesheet.
+
+6. Sam Zirbel : On this first Friday of the Revature training I read on what Factory and Singleton design patterns entailed.  Additionally I continued learning about TDD and trying to figure out the compatibility with Spring.  Over this past period I also prepared for the QC meeting that will be Today, Monday.
+
+## Day 4 : 
 
 1. Jameson Wang: Review the last days course content. Worked on Project 0. Today I am going to study the lecture and continue work on Project 0.
 
