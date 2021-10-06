@@ -3,7 +3,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
 ## Day 7 Reflection
-> _Written : Wed, Oct 6, 2021 : Day 8_
+> _Written : Wed, Oct 06, 2021 : Day 8_
 
 1. Jameson Wang: Read the Revature Pro course content. Worked on Project 0. Today I am going to study the lecture and continue to work on Project 0.
 
@@ -18,7 +18,8 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 6. Sam Zirbel : Yesterday I worked on refreshing myself on the Git commands and documenting them on my project wiki for easier future reference.  I also searched to see if there was a way to run a Test to check if a certain class extends another.  Also, a lot of studying of previous training material occurred and I believe I have memorized how to create personalized exceptions in java. Today I plan to begin TDD for the project’s scanner.
 
 
-## Day 6 Reflection : Tue, Oct 5, 2021
+## Day 6 Reflection
+> _Written : Tue, Oct 05, 2021 : Day 7_
 
 1. Jameson Wang: Worked on Project 0 and reviewed the lecture content. Going to study the lecture today and experiment with the coding projects in the demo on Github.
 
@@ -33,7 +34,8 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 6. Sam Zirbel : I have reviewed some of my mistakes from the QC meeting in an attempt to better answer questions in the One-On-One meeting.  Learning about Testing and TDD this past day caused revision of my initial testing notes - from herein I am going to focus more on working on project aspects touched on in class rather than going out of my way for things that have not.
 
 
-## Day 5 Reflection : Monday, Oct 4, 2021
+## Day 5 Reflection
+> _Written : Tues, Oct 05, 2021 : Day 7_
 
 1. Jameson Wang: Searched how to store passwords. Worked on Project 0. 
 
