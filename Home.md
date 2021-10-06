@@ -3,7 +3,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
 ## Day 7 Reflection
-> ###### Written : Wed, Oct 6, 2021 Day 8
+> _Written : Wed, Oct 6, 2021 : Day 8_
 
 1. Jameson Wang: Read the Revature Pro course content. Worked on Project 0. Today I am going to study the lecture and continue to work on Project 0.
 
