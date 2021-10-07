@@ -2,6 +2,22 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+## Day 8 Reflection
+> _Written : Thu, Oct 07, 2021 : Day 9_
+
+1. Jameson Wang: Studied the SQL for the demo database. Going to design and create a database for Project 0. Today I am going to study the lecture content and create a database for Project 0.
+
+2. Blake Dobbins: We studied SQL and cloud computing. I started working on adding logging to the project but ran into some issues that I will try to resolve today. 
+
+3. Justin Chang: Yesterday I planned out my relational database for project 0 and reviewed some of the lecture on SQL. Today I will start working on creating that database.
+
+4. Umer Zahid: Yesterday I added  logging methods to my project. Review some SQL commands. And study the material related to SQL. Completed the QC assessment test. Today again I am planning to study material and work on a project.
+
+5. Benjamin Linthicum: Reviewed the material on SQL, and am planning on starting work on my project 0 database.
+
+6. Sam Zirbel : Yesterday I discovered that with the Jupiter JUnit that the test cases are not seen if declared public - use of the void modifier by itself got them running eventually.  I also reviewed the end of the lecture where we started working with SQL.  Today I plan to create a separate project branch and work on completing a version of the project without TDD.
+
+
 ## Day 7 Reflection
 > _Written : Wed, Oct 06, 2021 : Day 8_
 
