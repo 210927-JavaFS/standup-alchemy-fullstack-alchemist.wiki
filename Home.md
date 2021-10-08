@@ -2,6 +2,22 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+## Day 9 Reflection
+> _Written : Fri, Oct 08, 2021 : Day 10_
+
+1. Jameson Wang: Worked on Project 0, used regular expressions to validate the username and password. Today, I am going to write SQL to create tables for the database.
+
+2. Blake Dobbins: We continued learning SQL and listened to another batch’s presentation on their project 3. I did a little bit more work on Project 0 with the flex time we had at the end of the day. I plan on getting most of the project done this weekend so that next week I can just resolve whatever problems I run into with help. 
+
+3. Justin Chang: Yesterday I created the relational database for project 0. Today I will figure out how to connect it to java programs.
+
+4. Umer Zahid: yesterday i worked on a sql database. I created all the database tables. Today I am planning to work on jdbc.
+
+5. Benjamin Linthicum: Started work on the database for project 0.
+
+6. Sam Zirbel : Yesterday I worked on project zero and creating some data storage objects.  I also looked into logging functionality and file streams.  Today I plan to start linking my project with the postgres Structured English Query Language database.
+
+
 ## Day 8 Reflection
 > _Written : Thu, Oct 07, 2021 : Day 9_
 
