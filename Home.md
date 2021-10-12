@@ -2,6 +2,39 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+
+## Day 11 Reflection
+> _Written : Tue, Oct 12, 2021 : Day 12_
+
+1. Jameson Wang: Reviewed the Quiz 2. Worked on Project 0. Today, I am going to study the lecture and continue to work on Project 0.
+
+2. Blake Dobbins: I reviewed week 2 material more in preparation for yesterday’s interview practice. I also finished setting up user instantiation. Today I’ll work on filling out the functions users can call to act on the database.
+
+3. Justin Chang: Continued working on project 0 and reviewed things I didn’t feel comfortable with from one on ones. Today I’ll keep working on the project.
+
+4. Umer Zahid: Yesturday i worked on project0
+
+5. Benjamin Linthicum: Yesterday I continued work on connecting my database to my java application. Today, I will have to complete that and then implement the logging and testing.
+
+6. Sam Zirbel : Yesterday I have worked on linking my database with with my java application.  I have also started some test coverage.  Today I plan to complete at least one table link with its associated methods.
+
+
+## Day 10 Reflection
+> _Written : Mon, Oct 11, 2021 : Day 11_
+
+1. Jameson Wang: Worked on Project 0. Connected the database. Review the knowledge on the classes. Today I am going to continue to work on Project 0.
+
+2. Blake Dobbins: I redid a lot of project 0 to more clearly fill a 3 layer architecture. I built what might be the first iteration of tables in my database. I also reviewed all the material for week 2 on Revature pro.
+
+3. Justin Chang: On Friday I studied the lecture material for the past week and also worked on project 0. Today I will continue working on project 0.
+
+4. Umer Zahid. Yesturday God blessed me with baby. But it kept me in hospital on weekends. Couldn't do much related to project. Try to make it up today
+
+5. Benjamin Linthicum: Continued work on project 0, finishing the classes and the overall design of the Java portion. Need to implement the controllers and service parts. 
+
+6. Sam Zirbel : I have studied and prepared for the one on ones.  Additionally I went and studied more on the DAO development model for use in the project.  I then worked on designing my tables and application on paper.  Eventually I decided that I would have to limit the features that were creeping in.
+
+
 ## Day 9 Reflection
 > _Written : Fri, Oct 08, 2021 : Day 10_
 
