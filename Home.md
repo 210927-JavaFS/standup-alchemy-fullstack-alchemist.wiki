@@ -12,7 +12,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 3. Justin Chang: Continued working on project 0 and reviewed things I didn’t feel comfortable with from one on ones. Today I’ll keep working on the project.
 
-4. Umer Zahid: Yesturday i worked on project0
+4. Umer Zahid: Yesterday I worked on project0. Today planning to work on it again.
 
 5. Benjamin Linthicum: Yesterday I continued work on connecting my database to my java application. Today, I will have to complete that and then implement the logging and testing.
 
