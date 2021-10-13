@@ -3,6 +3,22 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
 
+## Day 12 Reflection
+> _Written : Wed, Oct 13, 2021 : Day 13_
+
+1. Jameson Wang: Worked on Project 0. Today I am going to complete and test more of Project 0.
+
+2. Blake Dobbins: We went over HTML, CSS and a little bit of Javascript yesterday. I built a lot of the part of project 0 that handles the tables other than users. Today I’ll work on finishing them up and hopefully start working on the additional functionality of the other two types of users.
+
+3. Justin Chang: Yesterday I worked more on project 0 and today I will do the same.
+
+4. Umer Zahid: Yesterday during stand up found some exceptions in project 0. I fixed them after the stand up . today plan is to do testing and complete the rest of project for presentation.
+
+5. Benjamin Linthicum: Yesterday, I did a lot of work on the controllers for project 0, creating a general skeleton of it that needs to be filled in with service implementation. Today, I will do more of project 0.
+
+6. Sam ZIrbel : Yesterday I worked on the user login functionality of the application; New user, delete, etc. Today I hope to complete all the functionality of my application.
+
+
 ## Day 11 Reflection
 > _Written : Tue, Oct 12, 2021 : Day 12_
 
