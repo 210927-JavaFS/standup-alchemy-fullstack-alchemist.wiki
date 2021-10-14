@@ -3,6 +3,22 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
 
+## Day 13 Reflection
+> _Written : Thu, Oct 14, 2021 : Day 14_
+
+1. Jameson Wang: Reviewed the JavaScript knowledge points and worked on Project 2. Today I am going to study the lecture and review the lecture.
+
+2. Blake Dobbins: Yesterday we continued to cover Javascript. I got a lot more of project 0 working. All that’s left now giving the other users additional functionality, logging and testing.
+
+3. Justin Chang: Yesterday I finished many parts of project 0 and today I plan to finish it all up and clean up my code.
+
+4. Umer Zahid: Yesterday I worked on the admin user account of project0 and completed that part. Today i am planning to finish testing
+
+5. Benjamin Linthicum: Yesterday I completed many aspects of Project 0, including registration and login functions. Today, I simply need to modify those parts to add encryption, and then complete some of the other functions like bank account approval, bank account creation, transfering funds, etc. 
+
+6. Sam Zirbel : Yesterday I greatly improved the functionality of my Project 0. Today I hope to finish the last few topical aspects of the project.
+
+
 ## Day 12 Reflection
 > _Written : Wed, Oct 13, 2021 : Day 13_
 
