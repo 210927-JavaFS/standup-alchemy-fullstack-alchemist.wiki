@@ -2,7 +2,8 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
-# Day 14, Retrospective, Fri Oct 15, 2021
+## Day 14, Sprint Retrospective
+> _Written : Fri Oct 15, 2021
 
 Benjamin Linthicum: While my application was just about completely functionally complete (perhaps some more useful commands could be added to admin), the logging and Junit testing suffered as a result of the time crunch and are the most immediately glaring flaws of my project. In terms of functionality, some of the last features added were rushed such that they were not very sanitary. “Transgressions” should probably be a one-to-one relationship between employees, but is implemented with only a single foreign key pointing to the employee (as opposed to a foreign key in both tables), and no triggers to auto-create them alongside employees (they had to be created manually through sql commands, not the java app). While their functionality once created is near-perfect, fixing these corners I cut to accelerate their development in time for presentation would be an obvious next step in the long-term maintenance of this code.
 
