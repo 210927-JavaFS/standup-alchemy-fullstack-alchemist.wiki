@@ -2,6 +2,39 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+
+## Day 16 Reflection
+> _Written : Tue Oct 19, 2021_
+
+1. Jameson Wang: I reviewed the answer of the quiz. Studied on Revature Pro. Today I'm going to study the lecture and work on Project 1.
+
+2. Blake Dobbins: I reviewed last week’s topics yesterday, and got started on project 1. I set up the Kanban board and set up the tables and their relationships in the database. The next thing to do is set up the 3 tier architecture in Java. 
+
+3. Justin Chang: Yesterday I reviewed week 3 material on JS, Javalin, Jackson, and HTTP to get ready for one on ones.Today I will also be going over previous lectures to get ready for Project 1.
+
+4. Umer Zahid: Yesterday I reviewed the previous week's course material and further I reviewed the material to start project-1. Today planning to start with DAO
+
+5. Benjamin Linthicum: I reviewed some more of the material from last week, and set up my repository for project 1. Today I’ll simply pay attention to the lecture.
+
+6. Sam ZIrbel : Yesterday I reviewed the material from the previous week an tried to further understand the interrelation between the different web technologies we had discussed.  Today I will set up the outlined tables in the Project 1 description and begin implementing the DAO.
+
+
+## Day 15 Reflection
+> _Written : Mon Oct 18, 2021_
+
+1. Jameson Wang: Review the JavaScript lecture and source code. Studied on Revature Pro. Today, I am going to read the Project 1 Requirement and get started.
+
+2. Blake Dobbins: I’ve not started looking at the new project yet. I expect to get started on it this weekend as we still need to learn some things for it this week. This weekend I reviewed all the lecture notes.
+
+3. Justin Chang: Last Friday and during the weekend I reviewed the lecture material and recordings over week 3.
+
+4. Umer Zahid: Last friday we completed project-0 and found out some drawbacks. Then we read some of the important topics related to Jackson databind and rest. I repeated them and today I am planning to start project-01. I will start with the PostgreSQL database.
+
+5. Benjamin Linthicum: I reviewed some of the javascript material that was discussed during week 3. Today, I’m going to look at project 1’s requirements and see what can be done for it at this time.
+
+6. Sam Zirbel : Over these past couple days I have reviewed the recording from this past Friday.  Additionally I studied the material on Revature Pro and I also looked over the provided material for Project 1.  Today I hope to map out the databases I will be using, and to additionally start implementing my DAO for the project.
+
+
 ## Day 14, Sprint Retrospective of Project 0
 > _Written : Fri Oct 15, 2021_
 
