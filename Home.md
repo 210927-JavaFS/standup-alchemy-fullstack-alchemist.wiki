@@ -5,10 +5,6 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 ## Day 17 Reflection
 > _Written : Wed Oct 20, 2021_
 
-
-Day 17:
-Wednesday, Oct 20, 2021
-
 Blake Dobbins: We learned hibernate, which means building my tables in postgres was probably not useful. I think it’s better to wait to work on the project a bit more to avoid having to repeat anything else.
 
 Umer Zahid: Yesterday I was studying the course material especially related to hibernate and how it will work with our project1. I created some models. Today I am planning to create DAO and Services layers of it. I added some cards also on the Kanban board to see the progress. 
