@@ -2,6 +2,25 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+## Day 17 Reflection
+> _Written : Wed Oct 20, 2021_
+
+
+Day 17:
+Wednesday, Oct 20, 2021
+
+Blake Dobbins: We learned hibernate, which means building my tables in postgres was probably not useful. I think it’s better to wait to work on the project a bit more to avoid having to repeat anything else.
+
+Umer Zahid: Yesterday I was studying the course material especially related to hibernate and how it will work with our project1. I created some models. Today I am planning to create DAO and Services layers of it. I added some cards also on the Kanban board to see the progress. 
+
+Justin Chang: Yesterday I reviewed the lecture and the code on github. Today I plan to start making the kanban board for Project 1.
+
+Jameson Wang: Yesterday I reviewed the lecture and source code. Studied on Revature Pro. Going to study the lecture and probably work on Project 1.
+
+Benjamin Linthicum: Reviewed the material on Hibernate. Today, I will start project 1 by starting the kanban board and setting up the database schema.
+
+Sam Zirbel : Yesterday I started drawing out how I believe the database will be set up with Hibernate and deciding upon functions I would like to implement.  Today I will start implementing these thoughts once we determine what was causing a setback in Yesterday’s demo.
+
 
 ## Day 16 Reflection
 > _Written : Tue Oct 19, 2021_
