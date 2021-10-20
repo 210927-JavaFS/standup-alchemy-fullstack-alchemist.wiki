@@ -53,7 +53,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 ## Day 14, Sprint Retrospective of Project 0
 > _Written : Fri Oct 15, 2021_
 
-1.Jameson Wang: I think I need to polish the details in the project. Also I should write more Unit tests for the project. I also handle better input validation for example, if the field requires a number type what happens if I enter the English alphabet. Make it a project more like the production software project rather than a pet project. I need to learn more about the testing skills to ensure a better quality of the software. I hope the software have a better interface/UI.
+1. Jameson Wang: I think I need to polish the details in the project. Also I should write more Unit tests for the project. I also handle better input validation for example, if the field requires a number type what happens if I enter the English alphabet. Make it a project more like the production software project rather than a pet project. I need to learn more about the testing skills to ensure a better quality of the software. I hope the software have a better interface/UI.
 
 2. Blake Dobbins: My project needed more unit testing and input validation. I put in a lot of time, so I don’t think putting in more is the solution. Maybe I should have reduced the scope of features the project included. I should also try to use my time more efficiently. That will come with practice as I get more comfortable coding and finding and understanding answers online. I most liked the fact that my project was meeting a real world use case. I couldn’t find any online programs that do what my project does, so people could actually find it useful. 
 
