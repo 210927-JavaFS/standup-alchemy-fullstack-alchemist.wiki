@@ -5,7 +5,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 Day 19:
 > _Written : Friday, Oct 22, 2021_
 
-> 1. Jameson Wang: Please Note That Jameson Took A Job At Another Company.
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
 
 2. Blake Dobbins: Yesterday, we worked on the other pieces of the application to make it full stack. Today, I’ll review the parts of the lecture that I missed in the afternoon.
 
@@ -21,7 +21,7 @@ Day 19:
 Day 18 Reflection:
 > _Written : Thursday, Oct 21, 2021_
 
-> 1. Jameson Wang: Please Note That Jameson Took A Job At Another Company.
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
 
 2. Blake Dobbins: We learned more about hibernate and spent a lot of time working on an app that has three layers. I still haven’t made significant progress on the project and plan to do a lot over the weekend. 
 
