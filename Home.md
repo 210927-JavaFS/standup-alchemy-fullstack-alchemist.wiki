@@ -2,6 +2,38 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+Day 19:
+> _Written : Friday, Oct 22, 2021_
+
+> 1. Jameson Wang: Please Note That Jameson Took A Job At Another Company.
+
+2. Blake Dobbins: Yesterday, we worked on the other pieces of the application to make it full stack. Today, I’ll review the parts of the lecture that I missed in the afternoon.
+
+3. Justin Chang: Yesterday I reviewed the lecture material for the past week on hibernate. Today I will work on the database for project 1.
+
+4. Umer Zahid: Yesterday I worked on project 1 and I have completed the code on models, DAO and service layer. Today I will work on the controller and front end. 
+
+5. Benjamin Linthicum: Yesterday, I created the models for project 1, as well as most of the controller layer. Today, I will work on the service layer, and eventually start the front end.
+
+6. Sam Zirbel : Yesterday I had some issues with my Full Stack demo where the indexes were being imported in a different order than in my models. I was working on straightening out that issue and I also installed the Docker Desktop.  I now plan to start the application and hopefully have a prototype done by the next time we meet.
+
+
+Day 18 Reflection:
+> _Written : Thursday, Oct 21, 2021_
+
+> 1. Jameson Wang: Please Note That Jameson Took A Job At Another Company.
+
+2. Blake Dobbins: We learned more about hibernate and spent a lot of time working on an app that has three layers. I still haven’t made significant progress on the project and plan to do a lot over the weekend. 
+
+3. Justin Chang: Yesterday I reviewed the whole lecture on creating our first full stack application. Today I plan to review the requirements for the project and plan out how to do it.
+
+4. Umer Zahid: Yesterday I started the work on my project01. During the coding i got into alot of errors which tool a lot of my time to figure out how to go forward. Today I will work further to complete the project. 
+
+5. Benjamin Linthicum: Yesterday, I started work on project 1. Reviewing the lecture material helped refresh me on some of the necessary steps. Today, I will continue that work.
+
+6. Sam Zirbel : Yesterday we worked on our first full stack application and so I was reviewing various aspects of the application for understanding.  Today I plan to work on understanding the project a bit better.
+
+
 ## Day 17 Reflection
 > _Written : Wed Oct 20, 2021_
 
