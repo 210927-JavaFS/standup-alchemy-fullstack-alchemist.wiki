@@ -2,7 +2,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
-Day 19:
+## Day 19 Reflection:
 > _Written : Friday, Oct 22, 2021_
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
@@ -18,7 +18,7 @@ Day 19:
 6. Sam Zirbel : Yesterday I had some issues with my Full Stack demo where the indexes were being imported in a different order than in my models. I was working on straightening out that issue and I also installed the Docker Desktop.  I now plan to start the application and hopefully have a prototype done by the next time we meet.
 
 
-Day 18 Reflection:
+## Day 18 Reflection:
 > _Written : Thursday, Oct 21, 2021_
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
