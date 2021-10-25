@@ -2,6 +2,22 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+## Day 20 Reflection:
+> _Written : Monday, Oct 25, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+2. Blake Dobbins: I didn’t work a lot on my project this weekend. I just reviewed the material from the past couple weeks in preparation for today’s mock interviews.
+
+3. Justin Chang: Over the weekend I reviewed previous lecture material covering weeks 2, 3, and 4. Today I will go over creating a fullstack application again and get working on project 1.
+
+4. Umer Zahid: On weekend I reviewed the lectures and watched recordings to refresh myself. Worked on frontend of project1. Today I am going to work on my project1 and make myself ready for QC.
+
+5. Benjamin Linthicum: I reviewed the hibernate material extensively over the weekend while working on project 1. I plan on finishing up the backend quickly so that I can move on to the front end.
+
+6. Sam Zirbel : Since the last standup I worked on reviewing the last 3 weeks of material for the QC today at 3:30.  I also revisited a number of the demo’s and reviewed the project’s requirements.  Today I plan to work more on the project and setup my Kanban, repository, and database.
+
+
 ## Day 19 Reflection:
 > _Written : Friday, Oct 22, 2021_
 
