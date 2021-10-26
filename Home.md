@@ -2,6 +2,23 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+
+## Day 21:
+> _Written : Tuesday, Oct 26, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+2. Blake Dobbins: Because of the mock interviews yesterday, I did a lot of reviewing. Today I’ll look at setting up the core java for project 1, namely creating all the classes I’ll use. 
+
+3. Justin Chang: Yesterday I reviewed the material on front end development and hibernate to prepare for QC and one on ones. Today I will work on project 1.
+
+4. Umer Zahid: Yesterday I reviewed all the material we learned in the last 3 weeks and then I studied on Bootstrep to develop the front end. Today i am planning to work on project 01
+
+5. Benjamin Linthicum: I continued work on the backend, finishing the models.
+
+6. Sam Zirbel : Yesterday I worked on Project 1 and implemented everything for the Employee model, additionally I set up a basic html page with css inside the static folder.  Besides the project I read through the material upon Revature Pro for Monday of this week.  Yesterday I also reviewed the material from the past three weeks for quality control.  Today I hope to expand upon the html page and test functionality with postman.
+
+
 ## Day 20 Reflection:
 > _Written : Monday, Oct 25, 2021_
 
