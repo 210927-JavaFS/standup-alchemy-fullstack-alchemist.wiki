@@ -1,3 +1,5 @@
+# Welcome!!
+
 Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
@@ -18,6 +20,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam Zirbel : Yesterday I worked on connecting my model with the database to ensure that my hibernate methods were funcional.  Today I hope to add front end UI text fields for the user, which connect entered information with the database.  Once that is complete I will start implementing other models.
 
+> [Back To Top](#welcome)
 
 ## Day 21 Reflection
 > _Written : Tuesday, Oct 26, 2021_
@@ -34,6 +37,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam Zirbel : Yesterday I worked on Project 1 and implemented everything for the Employee model, additionally I set up a basic html page with css inside the static folder.  Besides the project I read through the material upon Revature Pro for Monday of this week.  Yesterday I also reviewed the material from the past three weeks for quality control.  Today I hope to expand upon the html page and test functionality with postman.
 
+> [Back To Top](#welcome)
 
 ## Day 20 Reflection:
 > _Written : Monday, Oct 25, 2021_
@@ -50,6 +54,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam Zirbel : Since the last standup I worked on reviewing the last 3 weeks of material for the QC today at 3:30.  I also revisited a number of the demo’s and reviewed the project’s requirements.  Today I plan to work more on the project and setup my Kanban, repository, and database.
 
+> [Back To Top](#welcome)
 
 ## Day 19 Reflection:
 > _Written : Friday, Oct 22, 2021_
@@ -66,6 +71,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam Zirbel : Yesterday I had some issues with my Full Stack demo where the indexes were being imported in a different order than in my models. I was working on straightening out that issue and I also installed the Docker Desktop.  I now plan to start the application and hopefully have a prototype done by the next time we meet.
 
+> [Back To Top](#welcome)
 
 ## Day 18 Reflection:
 > _Written : Thursday, Oct 21, 2021_
@@ -82,6 +88,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam Zirbel : Yesterday we worked on our first full stack application and so I was reviewing various aspects of the application for understanding.  Today I plan to work on understanding the project a bit better.
 
+> [Back To Top](#welcome)
 
 ## Day 17 Reflection
 > _Written : Wed Oct 20, 2021_
@@ -98,6 +105,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam Zirbel : Yesterday I started drawing out how I believe the database will be set up with Hibernate and deciding upon functions I would like to implement.  Today I will start implementing these thoughts once we determine what was causing a setback in Yesterday’s demo.
 
+> [Back To Top](#welcome)
 
 ## Day 16 Reflection
 > _Written : Tue Oct 19, 2021_
@@ -114,6 +122,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam ZIrbel : Yesterday I reviewed the material from the previous week an tried to further understand the interrelation between the different web technologies we had discussed.  Today I will set up the outlined tables in the Project 1 description and begin implementing the DAO.
 
+> [Back To Top](#welcome)
 
 ## Day 15 Reflection
 > _Written : Mon Oct 18, 2021_
@@ -130,6 +139,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam Zirbel : Over these past couple days I have reviewed the recording from this past Friday.  Additionally I studied the material on Revature Pro and I also looked over the provided material for Project 1.  Today I hope to map out the databases I will be using, and to additionally start implementing my DAO for the project.
 
+> [Back To Top](#welcome)
 
 ## Day 14, Sprint Retrospective of Project 0
 > _Written : Fri Oct 15, 2021_
@@ -152,6 +162,7 @@ Another area of improvement was the my test cases.  I had roughly 20 functional,
 
 Features that would like to add to the project include that I had arithmetic operations on the bird feeders and flowers, but I would have liked to implement them on the branches and leaves of the project.  I would also like to research whether in projects utilizing a database, if all their tables are connected with keys or if separate tables are compatible with function.  I would also like to subdivide down my employee category into tables relevant to clerks and gardeners.  The clerks would deal with account methods while the gardeners would meddle with the tree properties themselves.  Next, I would have liked to include a column inside my table for tree planting dates indicating the maximum number of trees within a grove.  This would decrement and increment as users were created.  A potential use of an unconnected table would be to store tree data when a user is deleted so that it could be paired with a new user without being destroyed.  Lastly, I would also like to learn to implement email and text messaging through java code for account verification purposes. </div>
 
+> [Back To Top](#welcome)
 
 ## Day 13 Reflection
 > _Written : Thu, Oct 14, 2021 : Day 14_
@@ -168,6 +179,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : Yesterday I greatly improved the functionality of my Project 0. Today I hope to finish the last few topical aspects of the project.
 
+> [Back To Top](#welcome)
 
 ## Day 12 Reflection
 > _Written : Wed, Oct 13, 2021 : Day 13_
@@ -184,6 +196,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam ZIrbel : Yesterday I worked on the user login functionality of the application; New user, delete, etc. Today I hope to complete all the functionality of my application.
 
+> [Back To Top](#welcome)
 
 ## Day 11 Reflection
 > _Written : Tue, Oct 12, 2021 : Day 12_
@@ -200,6 +213,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : Yesterday I have worked on linking my database with with my java application.  I have also started some test coverage.  Today I plan to complete at least one table link with its associated methods.
 
+> [Back To Top](#welcome)
 
 ## Day 10 Reflection
 > _Written : Mon, Oct 11, 2021 : Day 11_
@@ -216,6 +230,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : I have studied and prepared for the one on ones.  Additionally I went and studied more on the DAO development model for use in the project.  I then worked on designing my tables and application on paper.  Eventually I decided that I would have to limit the features that were creeping in.
 
+> [Back To Top](#welcome)
 
 ## Day 9 Reflection
 > _Written : Fri, Oct 08, 2021 : Day 10_
@@ -232,6 +247,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : Yesterday I worked on project zero and creating some data storage objects.  I also looked into logging functionality and file streams.  Today I plan to start linking my project with the postgres Structured English Query Language database.
 
+> [Back To Top](#welcome)
 
 ## Day 8 Reflection
 > _Written : Thu, Oct 07, 2021 : Day 9_
@@ -248,6 +264,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : Yesterday I discovered that with the Jupiter JUnit that the test cases are not seen if declared public - use of the void modifier by itself got them running eventually.  I also reviewed the end of the lecture where we started working with SQL.  Today I plan to create a separate project branch and work on completing a version of the project without TDD.
 
+> [Back To Top](#welcome)
 
 ## Day 7 Reflection
 > _Written : Wed, Oct 06, 2021 : Day 8_
@@ -264,6 +281,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : Yesterday I worked on refreshing myself on the Git commands and documenting them on my project wiki for easier future reference.  I also searched to see if there was a way to run a Test to check if a certain class extends another.  Also, a lot of studying of previous training material occurred and I believe I have memorized how to create personalized exceptions in java. Today I plan to begin TDD for the project’s scanner.
 
+> [Back To Top](#welcome)
 
 ## Day 6 Reflection
 > _Written : Tue, Oct 05, 2021 : Day 7_
@@ -280,6 +298,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : I have reviewed some of my mistakes from the QC meeting in an attempt to better answer questions in the One-On-One meeting.  Learning about Testing and TDD this past day caused revision of my initial testing notes - from herein I am going to focus more on working on project aspects touched on in class rather than going out of my way for things that have not.
 
+> [Back To Top](#welcome)
 
 ## Day 5 Reflection
 > _Written : Tues, Oct 05, 2021 : Day 7_
@@ -296,6 +315,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : On this first Friday of the Revature training I read on what Factory and Singleton design patterns entailed.  Additionally I continued learning about TDD and trying to figure out the compatibility with Spring.  Over this past period I also prepared for the QC meeting that will be Today, Monday.
 
+> [Back To Top](#welcome)
 
 ## Day 4 : 
 
@@ -311,6 +331,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : Yesterday I worked on reading documents in order to figure out TDD in java, this was instead of the previously planned code snippet regarding the scanner class which we talked about yesterday.  Today I plan to continue to flush out the mechanics of a java TDD.
 
+> [Back To Top](#welcome)
 
 ## Day 3
 
@@ -326,6 +347,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : Yesterday I was started looking into the java scanner class and started setting up the kanban board, brainstorming on the project, and outlining different deliverables.  Today I plan to start work on a project code snippet using the scanner class.
 
+> [Back To Top](#welcome)
 
 ## Day 2
 
@@ -341,6 +363,7 @@ Features that would like to add to the project include that I had arithmetic ope
 
 6. Sam Zirbel : Yesterday I reviewed my notes from class, and then I searched around for other information on the SDLC and found the MIT open courseware website and started watching one on agile development.
 
+> [Back To Top](#welcome)
 
 ## Day 1
 
@@ -355,3 +378,5 @@ Features that would like to add to the project include that I had arithmetic ope
 5. Benjamin Linthicum: Installed the necessary software. 
 
 6. Sam Zirbel : We Learned about SDLC and that evening I installed all the necessary software listed.  Additionally I began setting up revature specific items such as my email : samuel.zirbel@revature.net
+
+> [Back To Top](#welcome)
