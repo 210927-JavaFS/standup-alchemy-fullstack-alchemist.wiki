@@ -3,6 +3,22 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
 
+## Day 22 Reflection:
+> _Written: Wednesday, Oct 26, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+2. Blake Dobbins: We learned about typescript and angular yesterday, and I worked on setting up my classes and tables with Hibernate. I’ll look at adding logic to everything today.
+
+3. Justin Chang: Yesterday I worked a little on the backend of project 1. Today I will continue with that and get onto the middle and front layer.
+
+4. Umer Zahid: Yesterday I worked on frontend. I started the HTML page and some javascript functionality. Today I will continue my work.
+
+5. Benjamin Linthicum: I reviewed some of the material on typescript and angular.
+
+6. Sam Zirbel : Yesterday I worked on connecting my model with the database to ensure that my hibernate methods were funcional.  Today I hope to add front end UI text fields for the user, which connect entered information with the database.  Once that is complete I will start implementing other models.
+
+
 ## Day 21 Reflection
 > _Written : Tuesday, Oct 26, 2021_
 
