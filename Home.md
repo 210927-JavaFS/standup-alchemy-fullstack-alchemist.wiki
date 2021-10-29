@@ -5,6 +5,38 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
 
+## Day 24 Reflection:
+> _Written : Friday, Oct 29, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+3. Justin Chang: Yesterday I worked on fixing some bugs in my project 1. Today I will try to finish my project 1.
+
+5. Benjamin Linthicum: Yesterday I only had time to work a little on the front end of my project 1.
+
+4. Umer Zahid: Yesterday we were in a new group and we worked on a new project and we did it almost. Today I am planning to finish project 1. 
+
+6. Sam Zirbel : Yesterday in group we worked on a Jeopardy API project.  I also worked on my project one and read a number of articles on connecting html to the database.  Today I plan to complete a significant chunk of the project 1.
+
+> [Back To Top](#welcome)
+
+## Day 23 Reflection:
+> _Written : Thursday, Oct 28, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+2. Blake Dobbins: We learned more about angular yesterday. I continued working on the java part of the project. Once I finish that, I’ll look at setting up Javalin and making the html work.
+
+3. Justin Chang: Yesterday I finished the backend of project 1. Today I will work on the front end and review lecture material.
+
+4. Umer Zahid: Yesterday I worked on project01 and completed some frontend modules. Today I will work on it further to finish it. 
+
+5. Benjamin Linthicum: Yesterday I finished the DAO layer of project 1.
+
+6. Sam Zirbel : Yesterday I fixed all the issues I was having in connecting my Project 1 to the database using hibernate.  I also went through a few videos and tutorials regarding the technologies used in the project.  Today I will be implementing project functionality.
+
+> [Back To Top](#welcome)
+
 ## Day 22 Reflection:
 > _Written: Wednesday, Oct 26, 2021_
 
@@ -22,7 +54,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 > [Back To Top](#welcome)
 
-## Day 21 Reflection
+## Day 21 Reflection:
 > _Written : Tuesday, Oct 26, 2021_
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
