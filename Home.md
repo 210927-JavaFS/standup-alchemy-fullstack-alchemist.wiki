@@ -10,6 +10,8 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
 
+2. Blake Dobbins: I didn't get a lot done on my project yesterday, but it was very helpful to work with angular, which I now will be incorporating into the project.
+
 3. Justin Chang: Yesterday I worked on fixing some bugs in my project 1. Today I will try to finish my project 1.
 
 5. Benjamin Linthicum: Yesterday I only had time to work a little on the front end of my project 1.
