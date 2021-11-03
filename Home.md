@@ -5,6 +5,71 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
 
+## Day 27 Retrospective Over Project 1:
+> _Written : Tues, Nov 3, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+2. Blake Dobbins: Writing the java controller/ service and DAO layers went well I think as well as writing the html. The biggest problem I had during this project was debugging. I would have an issue pop up that would take way too long to resolve. So, the biggest thing I need to work on is following a better process that can address bugs. Despite simplifying the project as much as possible, I probably spent too much time on it, so once again I should work on using my time more efficiently.
+
+3. Justin Chang: I think that overall the project went well for me. I did experience some blocks over the course of the project but was able to implement fixes once I began searching online for solutions. I did, however, have a bug while presenting my application so I wish that I had caught that sooner and fixed it before the presentation. In the future, if given more time to work on this project, I would have spent more attention to detail on what is working, the front end design of the application, as well as implemented more features.
+
+4. Umer Zahid: Project 1 was very challenging and informatic also.Lot of new things came out which we usually don’t implement. I would say some testing need to done intensively. I will like to add image upload for my project and also transfer to Angular if I get more time to work on it. 
+
+5. Benjamin Linthicum: I was proud of the final result of my project. There were many nuances I had to learn for the front end, and I had to reference a lot of documentation and tutorials for Hibernate, but I was able to figure everything out for a functional end product. I am very grateful for the extension given on the project due date, as it allowed me to finish it and demonstrate my knowledge to its fullest extent.
+
+6. Sam Zirbel : I think that the project went well for me.  I created some example projects over the JS -> Javalin/Jetty and Java -> Hibernate which ended up being very helpful in the development of the 3rd iteration of my project.  I did feel that the documentation of Project 1 was much less clear than the documentation for the Project 0.  Over the course of the presentations there were a number of examples of people differing in their interpretation of the documentation.  As it stands, I followed the executive summary and the technical requirements and completed everything asked.  In the future I of course would include a logout button - but I would like to implement the project in angular.  I developed my single page application within JavaScript and that took over 800 lines of code.  I also used global html tags for a few buttons that were later added and then rewriting their attributes.  I only applied this methodology to buttons but not fields which took up so much room in the document.  Reusing these attributes would have greatly simplified my code.  I additional would have liked to link different javascript files in order to aid in the modularity of my code files so different functionality would have been implemented in different files, such as login in one file and account functions within another.  Within our group reflection we are also thinking that testing with mockito would be very helpful to prevent competing webpages.
+
+
+## Day 27 Reflection:
+> _Written : Tues, Nov 3, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+2. Blake Dobbins: I spent yesterday finishing up project 1, and am relieved to say it’s now completely functional. There’s probably some user input scenarios it can’t handle, but if the user uses it correctly, there won’t be any issues. 
+
+3. Justin Chang: Yesterday I spent my time reviewing week 5 material on angular and TS. Today I will study material we began learning in week 6.
+
+4. Umer Zahid: Yesterday I worked on an exercise which was done as a group during the class. Then I tried to build the project1 in Angular but because time was short I could not finish it. And later in day i read the Angular material for QC. Today will study the course material 
+
+5. Benjamin Linthicum: Yesterday I finished project 1 and reviewed some of the material on Angular in preparation for QC.
+
+6. Sam Zirbel : Yesterday I reviewed a little for the QC today.  I also changed a few things on my project for presentation and fixed the bug I was having with my Logging.
+
+
+## Day 26 Reflection:
+> _Written : Tues, Nov 2, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+2. Blake Dobbins: I didn’t work on the project yesterday unless you count everything done after midnight. But, the demos were helpful, and I plan on resolving my two remaining problems in it today: parsing the objects in Js correctly matching new table entries to the correct existing values in other tables. 
+
+3. Justin Chang: Yesterday I spent the day reviewing lectures on Angular in preparation for QC. Today I will continue to review those lectures.
+
+4. Umer Zahid: Yesterday I studied Angular12 and then tried to create a small project to get better understanding. Today I will keep reading about angular. 
+
+5. Benjamin Linthicum: Yesterday, I was incredibly tired from lack of sleep, and opted to go to sleep early in order to work on the project the next morning before work hours. I was able to complete more features for it, and it’s looking like it’ll be very much complete by Wednesday.
+
+6. Sam Zirbel : Yesterday I studied material relating to Angular 2+ in order to prepare for Today’s evaluations.  There was some material on Angular JS / 1 but that was a secondary item within the notes.  Today I hope to work on polishing my project a bit more - It would be nice to figure out how to divide my ~800 line javascript file into separate documents relating to feature.
+
+
+
+## Day 25 Reflection:
+> _Written : Monday, Nov 1, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+2. Blake Dobbins: I spent the weekend on the Project at the expense of the usual studying I do for monday QC. It was difficult. I spent a lot of time that yielded little results, mostly fixing errors. I’m dissatisfied with where I’ve ended up on it, seeing as I wasn’t able to parse the tables correctly into my html.
+
+3. Justin Chang: On Friday and over the past weekend I worked on finishing up project 1 and fixing bugs as well as tests and logbacks. Challenges that I found during the project included many bugs after implementing new features. One problem I found was while binding data that was being requested from the server to a variable, it kept showing as undefined when called in another function. I later found it was because it was an async function binding the data so I would have to first wait for the promise to be fulfilled then do something with the data. 
+
+4. Umer Zahid: I spend most of Friday finishing project-1 and then the weekend to study Angular. Project was really challenging. I had a lot of unexpected errors and searching for reference of errors was really hard and infomatic. Main challenge i faced with Hibernate mapping and api calling and binding the data to variables 
+
+5. Benjamin Linthicum: I spent the entire weekend working on Project 1. I found it frustrating how difficult it was to find even basic information I was looking for online for Hibernate and Javelin. When I found what I needed, it was often by accident, hours after I had given up and settled for a poorer solution. I made steady progress nonetheless, but the final product is not what I’d have hoped it would be.
+
+6. Sam Zirbel : I spent this entire weekend working on Project 1 - And I’m not sure that it was entirely due to time management.  There were times when I would be referred to the Hibernate Documentation to find the term I was searching for only included within a single bullet.  On top of that both Hibernate and Javalin decided to make all of their logging Debug which made it difficult to discern what was going wrong with them.  Despite everything I managed to finish the Project.  What I feel was the time best spent was when I divided the project down into mini understanding projects.  Once I had completed those I actually felt like I was making headway.  That said mini projects are relatively time consuming.  Starting the project earlier and putting more time in to it each day to finish before the deadline is definitely a goal.
+
+
 ## Day 24 Reflection:
 > _Written : Friday, Oct 29, 2021_
 
