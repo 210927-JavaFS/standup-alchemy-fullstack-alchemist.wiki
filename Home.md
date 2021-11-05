@@ -4,8 +4,31 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+
+## Day 29 Reflection:
+> _Written : Friday, Nov 5, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+> _2. Blake Dobbins: Please Not That Blake Was Transferred To Another Batch Group._
+
+3. Justin Chang: Yesterday I reviewed the past lecture material as well as studied previous material covered throughout training. Today we will start project 2.
+
+4. Umer Zahid: Yesterday We discussed project 2 in a group meeting. Finalized the name and functional requirements and discussed the way forward. I also study a little about angular to clear myself working on a project. Today I am going to start project 2 along with my team. 
+
+5. Benjamin Linthicum: Yesterday, we discussed as a group some of our plans for project 2.
+
+6. Sam Zirbel : Yesterday I reviewed material relevant to the Angular material and Yesterday’s Spring material.  I also worked on a written prototype for project 2.  Today I hope to review more material from weeks 5 & 6.
+
+7. Bryon Connolly: Yesterday, discussion about Project2. Today, Studying Angular, attending training, and working on use cases for Project 2 and Kanban board setup.
+
+
 ## Day 28 Reflection:
 > _Written : Thurs, Nov 4, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+> _2. Blake Dobbins: Please Not That Blake Was Transferred To Another Batch Group._
 
 3. Justin Chang: Yesterday I studied the past week 5 material on angular and typescript. Today I will go over Tim’s demos again.
 
