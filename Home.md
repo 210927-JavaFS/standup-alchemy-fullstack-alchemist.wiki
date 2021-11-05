@@ -4,9 +4,20 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+## Day 28 Reflection:
+> _Written : Thurs, Nov 4, 2021_
+
+3. Justin Chang: Yesterday I studied the past week 5 material on angular and typescript. Today I will go over Tim’s demos again.
+
+4. Umer Zahid: Yesterday I reviewed the course material for last week and also worked a little on angular to understand it better. Today planning to review Project 2 and start planning to handle it. 
+
+5. Benjamin Linthicum: Yesterday I studied a little on Angular.
+
+6. Sam Zirbel : Yesterday we presented over project 1 and had our QC interview.  Afterwards I reflected upon the project and thought of how our group could better prepare for the coming QC.  I also reviewed spring a a bit as well.
+
 
 ## Day 27 Retrospective Over Project 1:
-> _Written : Tues, Nov 3, 2021_
+> _Written : Wed, Nov 3, 2021_
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
 
@@ -22,7 +33,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 
 ## Day 27 Reflection:
-> _Written : Tues, Nov 3, 2021_
+> _Written : Wed, Nov 3, 2021_
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
 
