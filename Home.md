@@ -5,7 +5,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
 
-## Day 29 Reflection:
+## Day 29 Reflection (Welcome Bryon!!):
 > _Written : Friday, Nov 5, 2021_
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
@@ -22,8 +22,10 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 7. Bryon Connolly: Yesterday, discussion about Project2. Today, Studying Angular, attending training, and working on use cases for Project 2 and Kanban board setup.
 
+> [Back To Top](#welcome)
 
-## Day 28 Reflection:
+
+## Day 28 Reflection (Goodbye Blake!!):
 > _Written : Thurs, Nov 4, 2021_
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
@@ -37,6 +39,8 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 5. Benjamin Linthicum: Yesterday I studied a little on Angular.
 
 6. Sam Zirbel : Yesterday we presented over project 1 and had our QC interview.  Afterwards I reflected upon the project and thought of how our group could better prepare for the coming QC.  I also reviewed spring a a bit as well.
+
+> [Back To Top](#welcome)
 
 
 ## Day 27 Retrospective Over Project 1:
@@ -54,6 +58,8 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam Zirbel : I think that the project went well for me.  I created some example projects over the JS -> Javalin/Jetty and Java -> Hibernate which ended up being very helpful in the development of the 3rd iteration of my project.  I did feel that the documentation of Project 1 was much less clear than the documentation for the Project 0.  Over the course of the presentations there were a number of examples of people differing in their interpretation of the documentation.  As it stands, I followed the executive summary and the technical requirements and completed everything asked.  In the future I of course would include a logout button - but I would like to implement the project in angular.  I developed my single page application within JavaScript and that took over 800 lines of code.  I also used global html tags for a few buttons that were later added and then rewriting their attributes.  I only applied this methodology to buttons but not fields which took up so much room in the document.  Reusing these attributes would have greatly simplified my code.  I additional would have liked to link different javascript files in order to aid in the modularity of my code files so different functionality would have been implemented in different files, such as login in one file and account functions within another.  Within our group reflection we are also thinking that testing with mockito would be very helpful to prevent competing webpages.
 
+> [Back To Top](#welcome)
+
 
 ## Day 27 Reflection:
 > _Written : Wed, Nov 3, 2021_
@@ -70,6 +76,8 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam Zirbel : Yesterday I reviewed a little for the QC today.  I also changed a few things on my project for presentation and fixed the bug I was having with my Logging.
 
+> [Back To Top](#welcome)
+
 
 ## Day 26 Reflection:
 > _Written : Tues, Nov 2, 2021_
@@ -85,6 +93,8 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 5. Benjamin Linthicum: Yesterday, I was incredibly tired from lack of sleep, and opted to go to sleep early in order to work on the project the next morning before work hours. I was able to complete more features for it, and it’s looking like it’ll be very much complete by Wednesday.
 
 6. Sam Zirbel : Yesterday I studied material relating to Angular 2+ in order to prepare for Today’s evaluations.  There was some material on Angular JS / 1 but that was a secondary item within the notes.  Today I hope to work on polishing my project a bit more - It would be nice to figure out how to divide my ~800 line javascript file into separate documents relating to feature.
+
+> [Back To Top](#welcome)
 
 
 
@@ -103,6 +113,8 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 6. Sam Zirbel : I spent this entire weekend working on Project 1 - And I’m not sure that it was entirely due to time management.  There were times when I would be referred to the Hibernate Documentation to find the term I was searching for only included within a single bullet.  On top of that both Hibernate and Javalin decided to make all of their logging Debug which made it difficult to discern what was going wrong with them.  Despite everything I managed to finish the Project.  What I feel was the time best spent was when I divided the project down into mini understanding projects.  Once I had completed those I actually felt like I was making headway.  That said mini projects are relatively time consuming.  Starting the project earlier and putting more time in to it each day to finish before the deadline is definitely a goal.
 
+> [Back To Top](#welcome)
+
 
 ## Day 24 Reflection:
 > _Written : Friday, Oct 29, 2021_
@@ -120,6 +132,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 6. Sam Zirbel : Yesterday in group we worked on a Jeopardy API project.  I also worked on my project one and read a number of articles on connecting html to the database.  Today I plan to complete a significant chunk of the project 1.
 
 > [Back To Top](#welcome)
+
 
 ## Day 23 Reflection:
 > _Written : Thursday, Oct 28, 2021_
@@ -206,7 +219,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 > [Back To Top](#welcome)
 
-## Day 18 Reflection:
+## Day 18 Reflection (Goodbye Jameson!!):
 > _Written : Thursday, Oct 21, 2021_
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
