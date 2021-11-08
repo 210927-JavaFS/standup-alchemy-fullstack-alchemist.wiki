@@ -4,6 +4,25 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+## Day 30:
+> _Written : Monday, Nov 8, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+> _2. Blake Dobbins: Please Not That Blake Was Transferred To Another Batch Group._
+
+3. Justin Chang: Over the weekend I studied material on Spring and Angular to prepare for QC. Today I will be working on project 2 with my group.
+
+4. Umer Zahid: Over these past 3 days, we plan for project 2. Create Mock up and start the design. We had a meeting on Saturday at 9 and we worked as paired programmers and figured out that we need to learn the material to work efficiently. Then I created some service and repository layers. I was struck on spring AOP that i will continue today
+
+5. Benjamin Linthicum: I spent the weekend studying Spring and Angular. Today, I will work on project 2 with the rest of the group.
+
+6. Sam ZIrbel : Over this past period I worked on setting up the database tables and Spring models / repository classes.  I additionally put together a document outlining access to our chosen API.  Lastly we worked on making a project mock up so we could envision the different components we desired to produce.  Finally I studied the notes on the Spring and Spring Boot frameworks.
+
+7. Bryon Connolly: Worked on a project and studied some spring.  Today is my birthday.
+
+> [Back To Top](#welcome)
+
 
 ## Day 29 Reflection (Welcome Bryon!!):
 > _Written : Friday, Nov 5, 2021_
