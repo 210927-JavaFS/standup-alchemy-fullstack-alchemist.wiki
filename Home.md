@@ -4,6 +4,47 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
+
+## Day 32 Reflection
+> _Written : Wednesday, Nov 10, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+> _2. Blake Dobbins: Please Not That Blake Was Transferred To Another Batch Group._
+
+3. Justin Chang: Yesterday I did some mockup for my component and today I will start working on it.
+
+4. Umer Zahid: Yesterday I continuously worked on a project. Today I will continue work on a project and also read the stuff related to class. 
+
+5. Benjamin Linthicum: Yesterday I did some planning for my component on the project, and am prepared to make real progress on it today.
+
+6. Sam Zirbel : Yesterday I went through different demos on obtaining information from an external API.  I also planned out how the finished search component will be implemented.  Today I plan to finish the search component and to begin the movie information component.  I expect my biggest issue to come from using the observables to handle the information.
+
+> _7. Bryon Connolly: Please Note That Bryon Has Left The Program._
+
+> [Back To Top](#welcome)
+
+
+## Day 31 Reflection (Goodbye Bryon!!)
+Written _Tuesday, Nov 9, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+> _2. Blake Dobbins: Please Not That Blake Was Transferred To Another Batch Group._
+
+3. Justin Chang: Yesterday I looked into examples of SpringAOP Logging and also took my dogs to the vet. Today we will work more on project 2.
+
+4. Umer Zahid: Yesterday was a challenging day, we worked as a team for the exercise and we were almost able to submit the data to our database but there was a trick involved to handle the loop. Evening i studied the course material and today i am planning to work on the project.
+
+5. Benjamin Linthicum: Yesterday I studied a bit on some of the aspects of Spring that I was shaky on during QC.
+
+6. Sam Zirbel : Yesterday I was reviewing for the quiz and the one on ones.  Today I plan to work on the search portion of the project
+
+7. Bryon Connolly: Yesterday: my birthday. Today: it’s up in the air.
+
+> [Back To Top](#welcome)
+
+
 ## Day 30:
 > _Written : Monday, Nov 8, 2021_
 
