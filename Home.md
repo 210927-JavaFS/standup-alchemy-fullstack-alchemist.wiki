@@ -5,7 +5,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
 
-## Day 35
+## Day 35 Reflection
 > _Written : Monday, Nov 15, 2021:_
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
