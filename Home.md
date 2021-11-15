@@ -25,7 +25,7 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 > [Back To Top](#welcome)
 
 
-##Day 34
+## Day 34 Reflection
 > _Written : Friday, Nov 12, 2021_
 
 > _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
