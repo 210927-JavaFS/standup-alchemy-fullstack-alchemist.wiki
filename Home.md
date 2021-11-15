@@ -5,6 +5,66 @@ Welcome to the standup-alchemy-fullstack-alchemist wiki!
 # [To The Google Docs == ==> Standup Activity Log](https://docs.google.com/document/d/14lwTOZOd0abTN7Q7SUoSnPd-a4E07vCpkS1QLsUrh8s/edit?usp=sharing)
 
 
+## Day 35
+> _Written : Monday, Nov 15, 2021:_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+> _2. Blake Dobbins: Please Not That Blake Was Transferred To Another Batch Group._
+
+3. Justin Chang: Over the weekend I studied material on MSA architecture and also worked on Project 2’s favorite service on the front end as well as fixed the backend.
+
+4. Umer Zahid: Over the weekend I worked on project 2 login authentication part. Today I am planning to continue project 2.
+
+5. Benjamin Linthicum: Over the weekend I reviewed a lot of the material on microservices and did some work on the review feature for project 2.
+
+6. Sam Zirbel : Over the weekend I was working with piping observable subscriptions for the api access and using @Input @Output decorators and event emitters to pass values.  Sunday Evening I worked with Umer who showed entirely different approaches to my problems and helped to finish them.  Today I hope to work with Justin and Ben to link up functionality on the movie information page.
+
+> _7. Bryon Connolly: Please Note That Bryon Has Left The Program._
+
+> [Back To Top](#welcome)
+
+
+##Day 34
+> _Written : Friday, Nov 12, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+> _2. Blake Dobbins: Please Not That Blake Was Transferred To Another Batch Group._
+
+3. Justin Chang: Yesterday I spent my time working on the portfolio for phase 1. Today I will continue working on the backend for project 2.
+
+4. Umer Zahid: Yesterday i worked on project 2 and today planing to finish my task
+
+5. Benjamin Linthicum: Yesterday the portfolio occupied more of my time than I anticipated it would, so today I’m going to try to make up for the lost time on project 2.
+
+6. Sam Zirbel : Yesterday was mainly dedicated to completing the revature portfolio - Phase 1.  Today I will be dedicating to the backend of my project 2 as well as separating my front end into different services.  Additionally I will be trying out an idea for obtaining multiple movies from the API simultaneously, although I am not hopeful because the URI seems to only return a response of one movie.
+
+> _7. Bryon Connolly: Please Note That Bryon Has Left The Program._
+
+> [Back To Top](#welcome)
+
+
+## Day 33 Reflection
+> _Written : Thursday, Nov 11, 2021_
+
+> _1. Jameson Wang: Please Note That Jameson Took A Job At Another Company._
+
+> _2. Blake Dobbins: Please Not That Blake Was Transferred To Another Batch Group._
+
+3. Justin Chang: Yesterday I worked on the navbar component of Project 2 as well as starting designing how the favorites part should work. Today I will continue to work on implementation of the favorites portion.
+
+4. Umer Zahid: Yesterday I worked on the project 2 authentication module and implement the spring security with JWT on the backend. Today I will try to complete the front login and then move on to the forget password.
+
+5. Benjamin Linthicum: Yesterday I did a lot of ground work for the movie page, and today I will follow up on that.
+
+6. Sam Zirbel : Yesterday I worked and completed search functionality to access the API.  The issue I found was that even with wildcards the API will only pull up one movie at a time.  A workaround for this will be to pull up similar movies from the database for us to display related titles.  I also created a movie ts file and a movie-to-backend ts file and had started linking the search with the database backend.  Today I plan to finish linking the search with the backend and to implement the display for the movie information.  I will also add to the api document a better formatted JSON example of the returned fields from an API request.
+
+> _7. Bryon Connolly: Please Note That Bryon Has Left The Program._
+
+> [Back To Top](#welcome)
+
+
 ## Day 32 Reflection
 > _Written : Wednesday, Nov 10, 2021_
 
